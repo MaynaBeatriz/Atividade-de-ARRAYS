@@ -1,20 +1,33 @@
-let numeros = [];
+let personagem;
+let obra = [];
+let tipo = [];
 
-for (let i = 0; i < 5; i++) {
-
-    while (true) {
-        numeros[i]= Number(prompt("Digite um número:"));
-
-    if (isNaN(numeros[i])) {
-        alert("Você não digitou um número")
+while (true) {
+    personagem = prompt("Digite o nome do personagem:");
+    if (personagem.trim() == ""){
+ alert ("Nome Inválido!");
     }else{
         break;
-    } 
+    }
+   
 }
-} let mensagem = "=== NUMEROS === \n";
 
-for (let i = 0; i < numeros.length; i++) {
-mensagem += "números....." + numeros[i] + "\n";
-
+while (true) {
+    obra = prompt("Digite o nome da obra:");
+    if (obra.trim() == ""){
+ alert ("Nome Inválido!");
+    }else{
+        break;
+    }
+   
 }
-alert(mensagem)
+
+while (true) {
+    tipo = prompt("Digite o tipo:");
+    if (tipo.trim() == ""){
+ alert ("Nome Inválido!");
+    }else{
+        break;
+    }
+}
+alert("personagem:" + personagem + "\nobra:" + obra + "\ntipo:" + tipo);
