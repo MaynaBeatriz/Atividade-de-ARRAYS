@@ -1,33 +1,10 @@
-let personagem;
-let obra = [];
-let tipo = [];
+let soma = 0;
 
-while (true) {
-    personagem = prompt("Digite o nome do personagem:");
-    if (personagem.trim() == ""){
- alert ("Nome Inválido!");
-    }else{
-        break;
-    }
-   
-}
+for (let i = 0; i <= 5; i++) {
+    let nome = prompt("Digite o produto:");
+    let preco = Number(prompt("Digite o preço do produto:"));
 
-while (true) {
-    obra = prompt("Digite o nome da obra:");
-    if (obra.trim() == ""){
- alert ("Nome Inválido!");
-    }else{
-        break;
-    }
-   
+    soma += preco;
+    
 }
-
-while (true) {
-    tipo = prompt("Digite o tipo:");
-    if (tipo.trim() == ""){
- alert ("Nome Inválido!");
-    }else{
-        break;
-    }
-}
-alert("personagem:" + personagem + "\nobra:" + obra + "\ntipo:" + tipo);
+alert("O valor total dos produtos é $" + soma);
